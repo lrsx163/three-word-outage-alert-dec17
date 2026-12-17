@@ -3,6 +3,7 @@
 import os
 from pathlib import Path
 
+# Gate check: 46 characters total, no trailing newline in the output file.
 ENTRY = "Latency Went Geological (p99 measured in eras)"
 
 
